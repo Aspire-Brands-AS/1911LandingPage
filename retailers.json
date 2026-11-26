@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-16T07:53:16",
- "source": "Visma Business NXT company 5813776, brand 260, last 12 months",
+ "generated": "2026-11-24T00:00:00",
+ "source": "Visma Business NXT company 5813776, brand 260, last 12 months, customers > 1500 NOK",
  "retailers": [
   {
    "id": 1178,
@@ -61,8 +61,8 @@
   {
    "id": 1217,
    "name": "Buddy Brumunddal",
-   "address": "PB 348, 2380 Brumunddal",
-   "street": "PB 348",
+   "address": "Brugata 16, 2380 Brumunddal",
+   "street": "Brugata 16",
    "postcode": "2380",
    "city": "Brumunddal",
    "region": "east",
@@ -83,6 +83,20 @@
    "lat": null,
    "lng": null,
    "phone": "+47 22 73 17 00",
+   "website": "",
+   "hours": ""
+  },
+  {
+   "id": 1227,
+   "name": "Buddy Raufoss",
+   "address": "Storgt 41-43, 2830 Raufoss",
+   "street": "Storgt 41-43",
+   "postcode": "2830",
+   "city": "Raufoss",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 61 19 19 71",
    "website": "",
    "hours": ""
   },
@@ -131,9 +145,9 @@
   {
    "id": 1269,
    "name": "Dyrebutikken på Tangen",
-   "address": "Postboks 117 Tangen Nærsenter, 1451 Nesoddtangen",
-   "street": "Postboks 117 Tangen Nærsenter",
-   "postcode": "1451",
+   "address": "Vestveien 51, 1450 Nesoddtangen",
+   "street": "Vestveien 51",
+   "postcode": "1450",
    "city": "Nesoddtangen",
    "region": "east",
    "lat": null,
@@ -195,6 +209,34 @@
    "lat": null,
    "lng": null,
    "phone": "+47 99 15 18 14",
+   "website": "",
+   "hours": ""
+  },
+  {
+   "id": 2548,
+   "name": "Eidsvoll Verk Dyreklinikk",
+   "address": "Carsten Ankers veg 32, 2074 Eidsvoll Verk",
+   "street": "Carsten Ankers veg 32",
+   "postcode": "2074",
+   "city": "Eidsvoll Verk",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 35 90 18 14",
+   "website": "",
+   "hours": ""
+  },
+  {
+   "id": 3380,
+   "name": "Evidensia Orkdal",
+   "address": "Mælaveien 2, 7300 Orkanger",
+   "street": "Mælaveien 2",
+   "postcode": "7300",
+   "city": "Orkanger",
+   "region": "mid",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 72 48 02 00",
    "website": "",
    "hours": ""
   },
@@ -395,6 +437,20 @@
    "hours": ""
   },
   {
+   "id": 3686,
+   "name": "Pets Drammen",
+   "address": "Tomtegata 36, CC-senter, 3012 Drammen",
+   "street": "Tomtegata 36, CC-senter",
+   "postcode": "3012",
+   "city": "Drammen",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 32 83 09 25",
+   "website": "",
+   "hours": ""
+  },
+  {
    "id": 1424,
    "name": "Pets Dyrebutikken Harstad",
    "address": "Verkstedveien 1, 9406 Harstad",
@@ -419,6 +475,20 @@
    "lat": null,
    "lng": null,
    "phone": "+47 66 84 82 20",
+   "website": "",
+   "hours": ""
+  },
+  {
+   "id": 1502,
+   "name": "Pets Liertoppen",
+   "address": "Prestebråtan 6, 3300 Hokksund",
+   "street": "Prestebråtan 6",
+   "postcode": "3300",
+   "city": "Hokksund",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 32 84 83 97",
    "website": "",
    "hours": ""
   },
@@ -587,6 +657,34 @@
    "lat": null,
    "lng": null,
    "phone": "+47 97 89 67 01",
+   "website": "",
+   "hours": ""
+  },
+  {
+   "id": 1597,
+   "name": "Zoo Markedet",
+   "address": "Flisveien 3, 3055 Krokstadelva",
+   "street": "Flisveien 3",
+   "postcode": "3055",
+   "city": "Krokstadelva",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 32 23 04 70",
+   "website": "",
+   "hours": ""
+  },
+  {
+   "id": 1598,
+   "name": "Zoomarkedet Eiker",
+   "address": "Prestebråtan 6, 3300 Hokksund",
+   "street": "Prestebråtan 6",
+   "postcode": "3300",
+   "city": "Hokksund",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 32 75 78 37",
    "website": "",
    "hours": ""
   },
