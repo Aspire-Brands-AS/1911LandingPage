@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-24T00:00:00",
+ "generated": "2026-12-07T08:00:00",
  "source": "Visma Business NXT company 5813776, brand 260, last 12 months, customers > 1500 NOK",
  "retailers": [
   {
@@ -13,7 +13,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 67 53 02 00",
-   "website": "",
+   "website": "https://www.4poter.no",
    "hours": ""
   },
   {
@@ -111,7 +111,7 @@
    "lat": null,
    "lng": null,
    "phone": "",
-   "website": "",
+   "website": "https://buskerudzoo.no",
    "hours": ""
   },
   {
@@ -181,7 +181,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 93 40 40 02",
-   "website": "",
+   "website": "https://www.dyriskbutikken.no",
    "hours": ""
   },
   {
@@ -307,7 +307,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 51 58 44 00",
-   "website": "",
+   "website": "https://www.hcpet.no",
    "hours": ""
   },
   {
@@ -335,7 +335,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 48 33 65 56",
-   "website": "",
+   "website": "https://utstyrtilhund.no",
    "hours": ""
   },
   {
@@ -377,7 +377,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 33 33 36 70",
-   "website": "",
+   "website": "https://krizoo.no",
    "hours": ""
   },
   {
@@ -405,7 +405,21 @@
    "lat": null,
    "lng": null,
    "phone": "+47 90 12 66 44",
-   "website": "",
+   "website": "https://maxdyrebutikk.no",
+   "hours": ""
+  },
+  {
+   "id": 1700,
+   "name": "Mjøndalen Zoo",
+   "address": "Arbeidergata 22, 3050 Mjøndalen",
+   "street": "Arbeidergata 22",
+   "postcode": "3050",
+   "city": "Mjøndalen",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 94 84 54 49",
+   "website": "https://4beinte.no",
    "hours": ""
   },
   {
@@ -420,6 +434,20 @@
    "lng": null,
    "phone": "+47 95 96 00 87",
    "website": "",
+   "hours": ""
+  },
+  {
+   "id": 3982,
+   "name": "Pawsome",
+   "address": "Eivenstuen 1, 2022 Gjerdrum",
+   "street": "Eivenstuen 1",
+   "postcode": "2022",
+   "city": "Gjerdrum",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 98 33 95 96",
+   "website": "https://pawsomepets.no",
    "hours": ""
   },
   {
@@ -461,7 +489,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 77 06 22 57",
-   "website": "",
+   "website": "https://dyrebutikk1.no",
    "hours": ""
   },
   {
@@ -545,7 +573,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 91 92 22 02",
-   "website": "",
+   "website": "https://zootropia.no",
    "hours": ""
   },
   {
@@ -559,7 +587,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 41 54 23 04",
-   "website": "",
+   "website": "https://petz.no",
    "hours": ""
   },
   {
@@ -573,7 +601,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 40 00 19 70",
-   "website": "",
+   "website": "https://runeshundeforservice.no",
    "hours": ""
   },
   {
@@ -601,7 +629,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 47 64 29 52",
-   "website": "",
+   "website": "https://sarasutsalgforpoter.no",
    "hours": ""
   },
   {
@@ -619,6 +647,20 @@
    "hours": ""
   },
   {
+   "id": 1448,
+   "name": "Skoger Dyrehotell",
+   "address": "Bergsjordet 14, 3074 Sande i Vestfold",
+   "street": "Bergsjordet 14",
+   "postcode": "3074",
+   "city": "Sande i Vestfold",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 90 60 47 15",
+   "website": "",
+   "hours": ""
+  },
+  {
    "id": 1599,
    "name": "Stavanger Dyrebutikk Randaberg",
    "address": "Randabergveien 310, 4073 Randaberg",
@@ -629,7 +671,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 47 71 10 00",
-   "website": "",
+   "website": "https://stavangerdyrebutikk.no",
    "hours": ""
   },
   {
@@ -644,6 +686,20 @@
    "lng": null,
    "phone": "+47 90 41 02 20",
    "website": "https://thorsheimkennel.no",
+   "hours": ""
+  },
+  {
+   "id": 1562,
+   "name": "Tom & Jerry Zoo",
+   "address": "Hardangervegen 640, 5610 Øystese",
+   "street": "Hardangervegen 640",
+   "postcode": "5610",
+   "city": "Øystese",
+   "region": "west",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 40 40 08 26",
+   "website": "",
    "hours": ""
   },
   {
@@ -671,7 +727,21 @@
    "lat": null,
    "lng": null,
    "phone": "+47 32 23 04 70",
-   "website": "",
+   "website": "https://shop.zoomarkedet.no",
+   "hours": ""
+  },
+  {
+   "id": 4402,
+   "name": "Zoohaven",
+   "address": "Krags gate 81, 4950 Risør",
+   "street": "Krags gate 81",
+   "postcode": "4950",
+   "city": "Risør",
+   "region": "south",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 91 92 99 93",
+   "website": "https://zoohaven.no",
    "hours": ""
   },
   {
@@ -685,7 +755,7 @@
    "lat": null,
    "lng": null,
    "phone": "+47 32 75 78 37",
-   "website": "",
+   "website": "https://shop.zoomarkedet.no",
    "hours": ""
   },
   {
