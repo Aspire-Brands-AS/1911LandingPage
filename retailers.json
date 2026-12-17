@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T08:00:00",
+ "generated": "2026-12-17T14:15:00",
  "source": "Visma Business NXT company 5813776, brand 260, last 12 months, customers > 1500 NOK",
  "retailers": [
   {
@@ -339,6 +339,20 @@
    "hours": ""
   },
   {
+   "id": 3647,
+   "name": "Jaktia Bjørkelangen",
+   "address": "Rådhusveien 2C, 1940 Bjørkelangen",
+   "street": "Rådhusveien 2C",
+   "postcode": "1940",
+   "city": "Bjørkelangen",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 63 85 05 00",
+   "website": "",
+   "hours": ""
+  },
+  {
    "id": 4051,
    "name": "Jaktkompis",
    "address": "Unnliveien 10, 8023 Bodø",
@@ -367,6 +381,20 @@
    "hours": ""
   },
   {
+   "id": 1416,
+   "name": "Krizoo Dyresenter",
+   "address": "Stokke ravei 795, 3160 Stokke",
+   "street": "Stokke ravei 795",
+   "postcode": "3160",
+   "city": "Stokke",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 33 33 85 57",
+   "website": "",
+   "hours": ""
+  },
+  {
    "id": 3690,
    "name": "Krizoo Tønsberg",
    "address": "Håndverkergaten 4, 3117 Tønsberg",
@@ -378,6 +406,20 @@
    "lng": null,
    "phone": "+47 33 33 36 70",
    "website": "https://krizoo.no",
+   "hours": ""
+  },
+  {
+   "id": 1425,
+   "name": "Lady og Landstrykern",
+   "address": "Industriveien 4, 3515 Hønefoss",
+   "street": "Industriveien 4",
+   "postcode": "3515",
+   "city": "Hønefoss",
+   "region": "east",
+   "lat": null,
+   "lng": null,
+   "phone": "+47 32 12 82 59",
+   "website": "",
    "hours": ""
   },
   {
